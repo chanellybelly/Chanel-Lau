@@ -129,3 +129,38 @@ Using AI as a supporting resource helped me better
 understand the financial concepts, identify relevant
 research sources, and recognize the importance of
 validating and documenting market assumptions.
+
+
+
+
+
+
+## Stage 5 – Validation and Decision Memo
+
+**Date:** December 4, 2026
+
+**AI Tool Used:** ChatGPT
+
+### Prompt 1: Independent LLM Analysis
+
+Using only the two attached documents, independently compute all FX hedging outcomes for the assigned scenario and recommend a hedging strategy to the CFO. Show your calculations and explain the reasoning behind your recommendation.
+
+### Purpose
+
+The purpose of this prompt was to test whether my Stage 2 specification and Stage 4 market data memo contained enough information to reproduce the hedging calculations without relying on my Excel workbook.
+
+### Validation and Findings
+
+I used the independent AI response as a reference to evaluate the results from my Stage 4 workbook. The main hedging outcomes were consistent, and the forward hedge provided the highest USD proceeds across all 11 sensitivity scenarios.
+
+I also used ChatGPT to help identify potential limitations in my original specification and better understand the difference between the assigned forward rate and the interest parity-implied forward rate.
+
+### Decision Memo
+
+Based on the financial results and sensitivity analysis, I selected the forward hedge as the recommended strategy because it provided the highest proceeds while eliminating exchange rate uncertainty. I used AI to support my analysis and assist with organizing and communicating my findings in the decision memo.
+
+### Reflection
+
+This stage helped me better understand the importance of validating financial models and evaluating the advantages and disadvantages of different hedging strategies. I also realized that my original specification could have been more detailed regarding the call option and unhedged position.
+
+AI served as a supporting tool for interpreting results, identifying areas for improvement, and developing the written analysis. Ultimately, the recommendation was based on the financial results, sensitivity analysis, and assumptions documented throughout the project.
